@@ -5,13 +5,15 @@
 We answer the open problem of Ide, Konno and Mano (arXiv:2611.31635v1, §5, p. 14) for symmetric hypercube walks by a necessary and sufficient condition on Walsh eigenvalue collisions and increment sizes. After time averaging, a common weak limit of the scaled Hamming distance exists exactly when the collision probabilities converge at every fixed weight, a normalized second-order statistic vanishes, and the odd-weight collisions satisfy a further vanishing condition. We give a product formula for the discrete limit when the extreme increments have negligible mass. The first unequal moment can have any prescribed odd order.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25427319](https://doi.org/10.5281/zenodo.25427319)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25427318](https://doi.org/10.5281/zenodo.25427318)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [ide-konno-mano-2026-hypercube-walk-limit-coincidence](https://mathesis-omega-research.apps.chrono-ai.fun/papers/ide-konno-mano-2026-hypercube-walk-limit-coincidence?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Coincidence of hypercube walk limits: a criterion for the open problem of Ide, Konno and Mano. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/ide-konno-mano-2026-hypercube-walk-limit-coincidence?version=2
+Haobo Ma, Wenlin Zhang (2026). Coincidence of hypercube walk limits: a criterion for the open problem of Ide, Konno and Mano. Mathesis, version 2. https://doi.org/10.5281/zenodo.25427319
 
 ## Statement progress
 
