@@ -1,0 +1,34 @@
+{
+  "generated_paths": [
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "CONTRIBUTING.md",
+    "LICENSES/CC-BY-4.0.txt",
+    "README.md",
+    "formalization/nodes.json",
+    "manuscript/README.txt",
+    "manuscript/check.py",
+    "manuscript/metadata.json",
+    "manuscript/note.tex",
+    "paper.json",
+    "paper.pdf",
+    "source.archive"
+  ],
+  "generator_version": "0.1.0",
+  "sha256": {
+    "CHANGELOG.md": "1e6376c7ebb33eda12a88e6c3e23f0ff532de7958ffda7cd89b04f3f025eb5ab",
+    "CITATION.cff": "15738a44da828fc8a587fc16c1e7545dcbeb745496bcef6e84cf3208c5b472d1",
+    "CONTRIBUTING.md": "8ed3b77e4a766e844a7ee8fbcacf28b433ac5de67ea525d2d39fd0c434b31476",
+    "LICENSES/CC-BY-4.0.txt": "58230517b7895aa219ff46a6ed63e67057a1582fb9ea054b16728a8c13525650",
+    "README.md": "8c88100c5a8b3d0c5fb12925f478d5ed046f76f042971274011b9bc466a1984d",
+    "formalization/nodes.json": "5ac7a530233bf77922741dbe4db973fc118187bd77037376080f74995d11f305",
+    "manuscript/README.txt": "71c8e633c63a1bb971ceddccf179db3068f37fc3278ece124b5acb79edb5c6db",
+    "manuscript/check.py": "762a8c5c7028a11386be0575f84501fcbf4d9fa8c94b087277f177eeef7edebf",
+    "manuscript/metadata.json": "5e9a7c66a6df9e1e9c8d0dea75a380d2d30dc551fae00b8f2dbd70ee7a58232e",
+    "manuscript/note.tex": "8bddc5a6002418edfdc363b0f73cf6b7468adfd2a236b5be23ec14fd714da63f",
+    "paper.json": "445f8f357faed5856331f2dcf4bbe4be63db97ba7807c111d868d5e07af3ddee",
+    "paper.pdf": "f31a71ecc959d9481b883e3bd164d51d8568de06bbcc8b96e03a470feb80967f",
+    "source.archive": "2fe956fc3630af1a3bc0ed6901ec40d9b468bc3bb08cb891a73dfd2baad2520c"
+  },
+  "snapshot_identity": "5a23ef83cb8cedc3d8c157c8fe11943313543aabb4432b5d90a097402ed3ed6a"
+}

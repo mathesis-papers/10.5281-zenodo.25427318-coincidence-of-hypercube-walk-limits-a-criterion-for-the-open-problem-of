@@ -1,0 +1,291 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:ide-konno-mano-2026-hypercube-walk-limit-coincidence:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "edbc3a40f80dc0a1cbe404f3201b828fd8b898ba",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/edbc3a40f80dc0a1cbe404f3201b828fd8b898ba/D5/S3/Quantum/Dynamics/SymmetricHypercubeWalk/Criterion.lean"
+      },
+      "lineage": "collected:ide-konno-mano-2026-hypercube-walk-limit-coincidence:s1",
+      "macros": {
+        "\\E": "\\mathbb E",
+        "\\Prob": "\\mathbb P",
+        "\\one": "\\mathbf 1"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ide-konno-mano-2026-hypercube-walk-limit-coincidence",
+      "scope": "in_scope",
+      "statement": "The two radial laws have a common weak limit if and only if, for\nevery $k\\ge1$, $B_{d,k}$ converges and $\\Delta_{d,k}\\to0$.\nThe limits of $B_{d,k}$ are the moments of $1-2X$ for $X$ with the\ncommon law. Vanishing of all these corrections alone is equivalent to\n\\[\n \\int f\\,d\\nu_{C,d}-\\int f\\,d\\nu_{D,d}\\longrightarrow0\n \\qquad(f\\in C[0,1]).\n\\]\nThus if either sequence converges to a given law, the other converges\nto it exactly when all the corrections vanish.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Coincidence of hypercube walk limits: a criterion for the open problem of Ide, Konno and Mano",
+      "toolchain": null,
+      "version": 2,
+      "work": "ide-konno-mano-2026-hypercube-walk-limit-coincidence"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:ide-konno-mano-2026-hypercube-walk-limit-coincidence:2:s2",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "edbc3a40f80dc0a1cbe404f3201b828fd8b898ba",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/edbc3a40f80dc0a1cbe404f3201b828fd8b898ba/D5/S3/Quantum/Dynamics/SymmetricHypercubeWalk/Criterion.lean"
+      },
+      "lineage": "collected:ide-konno-mano-2026-hypercube-walk-limit-coincidence:s2",
+      "macros": {
+        "\\E": "\\mathbb E",
+        "\\Prob": "\\mathbb P",
+        "\\one": "\\mathbf 1"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ide-konno-mano-2026-hypercube-walk-limit-coincidence",
+      "scope": "in_scope",
+      "statement": "All the corrections vanish asymptotically if and only if\n\\[\n t_d\\to0\\qquad\\text{and}\\qquad m_d B_{d,k}\\to0\n \\quad\\text{for every fixed odd } k\\ge1.\n\\]\nIn fact $\\Delta_{d,2}\\to0$ alone is equivalent to $t_d\\to0$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Coincidence of hypercube walk limits: a criterion for the open problem of Ide, Konno and Mano",
+      "toolchain": null,
+      "version": 2,
+      "work": "ide-konno-mano-2026-hypercube-walk-limit-coincidence"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:ide-konno-mano-2026-hypercube-walk-limit-coincidence:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "edbc3a40f80dc0a1cbe404f3201b828fd8b898ba",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/edbc3a40f80dc0a1cbe404f3201b828fd8b898ba/D5/S3/Quantum/Dynamics/SymmetricHypercubeWalk/Criterion.lean"
+      },
+      "lineage": "collected:ide-konno-mano-2026-hypercube-walk-limit-coincidence:s3",
+      "macros": {
+        "\\E": "\\mathbb E",
+        "\\Prob": "\\mathbb P",
+        "\\one": "\\mathbf 1"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ide-konno-mano-2026-hypercube-walk-limit-coincidence",
+      "scope": "in_scope",
+      "statement": "If the continuous laws converge to $\\mu$, the discrete laws converge\nto $\\mu$ exactly when $t_d\\to0$ and either $\\mu$ is invariant under\n$x\\mapsto1-x$ or $m_d\\to0$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Coincidence of hypercube walk limits: a criterion for the open problem of Ide, Konno and Mano",
+      "toolchain": null,
+      "version": 2,
+      "work": "ide-konno-mano-2026-hypercube-walk-limit-coincidence"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:ide-konno-mano-2026-hypercube-walk-limit-coincidence:2:s4",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "edbc3a40f80dc0a1cbe404f3201b828fd8b898ba",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/edbc3a40f80dc0a1cbe404f3201b828fd8b898ba/D5/S3/Quantum/Dynamics/SymmetricHypercubeWalk/Criterion.lean"
+      },
+      "lineage": "collected:ide-konno-mano-2026-hypercube-walk-limit-coincidence:s4",
+      "macros": {
+        "\\E": "\\mathbb E",
+        "\\Prob": "\\mathbb P",
+        "\\one": "\\mathbf 1"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ide-konno-mano-2026-hypercube-walk-limit-coincidence",
+      "scope": "in_scope",
+      "statement": "Suppose $a\\to1$, $\\nu_{C,d}\\Rightarrow X$ and $H/d\\Rightarrow Z$,\nwhere the arrows denote convergence in law and $X,Z$ are taken\nindependent. Then the discrete limit is the equal mixture of the laws of\n\\[\n X\\qquad\\text{and}\\qquad X+Z-2XZ .\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Coincidence of hypercube walk limits: a criterion for the open problem of Ide, Konno and Mano",
+      "toolchain": null,
+      "version": 2,
+      "work": "ide-konno-mano-2026-hypercube-walk-limit-coincidence"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:ide-konno-mano-2026-hypercube-walk-limit-coincidence:2:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "edbc3a40f80dc0a1cbe404f3201b828fd8b898ba",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/edbc3a40f80dc0a1cbe404f3201b828fd8b898ba/D5/S3/Quantum/Dynamics/SymmetricHypercubeWalk/Criterion.lean"
+      },
+      "lineage": "collected:ide-konno-mano-2026-hypercube-walk-limit-coincidence:s5",
+      "macros": {
+        "\\E": "\\mathbb E",
+        "\\Prob": "\\mathbb P",
+        "\\one": "\\mathbf 1"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ide-konno-mano-2026-hypercube-walk-limit-coincidence",
+      "scope": "in_scope",
+      "statement": "Suppose that for every fixed $k\\ge1$,\n$\\Prob(F,\\ U\\ne V)\\to0$. Then the continuous limit is the\narcsine law on $[0,1]$, and the discrete walk has this limit\nexactly when $t_d\\to0$. This applies in particular to eventually\ndistinct shell eigenvalues and to any fixed positive increment size.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Coincidence of hypercube walk limits: a criterion for the open problem of Ide, Konno and Mano",
+      "toolchain": null,
+      "version": 2,
+      "work": "ide-konno-mano-2026-hypercube-walk-limit-coincidence"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s6",
+      "contributor": null,
+      "identity": "collected:ide-konno-mano-2026-hypercube-walk-limit-coincidence:2:s6",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "edbc3a40f80dc0a1cbe404f3201b828fd8b898ba",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/edbc3a40f80dc0a1cbe404f3201b828fd8b898ba/D5/S3/Quantum/Dynamics/SymmetricHypercubeWalk/Criterion.lean"
+      },
+      "lineage": "collected:ide-konno-mano-2026-hypercube-walk-limit-coincidence:s6",
+      "macros": {
+        "\\E": "\\mathbb E",
+        "\\Prob": "\\mathbb P",
+        "\\one": "\\mathbf 1"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ide-konno-mano-2026-hypercube-walk-limit-coincidence",
+      "scope": "in_scope",
+      "statement": "For independent flips of each bit with fixed probability $0<r<1$,\n$r\\ne1/2$, the continuous limit is arcsine and the discrete limit\nmixes it equally with its image under $x\\mapsto r+(1-2r)x$.\nAt $r=1/2$ the two limits are $\\delta_0$ and\n$(\\delta_0+\\delta_{1/2})/2$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Coincidence of hypercube walk limits: a criterion for the open problem of Ide, Konno and Mano",
+      "toolchain": null,
+      "version": 2,
+      "work": "ide-konno-mano-2026-hypercube-walk-limit-coincidence"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s7",
+      "contributor": null,
+      "identity": "collected:ide-konno-mano-2026-hypercube-walk-limit-coincidence:2:s7",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "edbc3a40f80dc0a1cbe404f3201b828fd8b898ba",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/edbc3a40f80dc0a1cbe404f3201b828fd8b898ba/D5/S3/Quantum/Dynamics/SymmetricHypercubeWalk/Criterion.lean"
+      },
+      "lineage": "collected:ide-konno-mano-2026-hypercube-walk-limit-coincidence:s7",
+      "macros": {
+        "\\E": "\\mathbb E",
+        "\\Prob": "\\mathbb P",
+        "\\one": "\\mathbf 1"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ide-konno-mano-2026-hypercube-walk-limit-coincidence",
+      "scope": "in_scope",
+      "statement": "For every odd $L\\ge1$ there are strictly positive symmetric laws\nwith $t_d\\to0$ for which both radial laws converge and their limiting\nshifted moments first differ at order $L$, by $2^{1-L}$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Coincidence of hypercube walk limits: a criterion for the open problem of Ide, Konno and Mano",
+      "toolchain": null,
+      "version": 2,
+      "work": "ide-konno-mano-2026-hypercube-walk-limit-coincidence"
+    }
+  ]
+}
